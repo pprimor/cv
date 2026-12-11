@@ -103,16 +103,15 @@
 \section{About me}
     \justifying
 
-I am a software engineer at \href{https://pageproof.com/}{PageProof}, a small remote team building online proofing for marketing and creative teams. My part is the integrations platform: the plugins that let people review proofs inside Canva, Microsoft Office, Adobe Creative Cloud, Final Cut Pro and Jira, the OAuth 2.0 / OpenID Connect server, and the Electron desktop app. Most of it is TypeScript, React and Node.js; Swift and C++ appear when a host leaves no other option. \textbf{Languages:} Portuguese (native) and English (fluent).
+I am a full-stack software engineer at \href{https://pageproof.com/}{PageProof}, a small remote team building online proofing for marketing and creative teams. I work on the integrations platform and build both ends of each integration: the interface that runs inside Canva, Microsoft Office, Adobe Creative Cloud, Final Cut Pro or Jira, and the Node.js services, OAuth 2.0 / OpenID Connect server and Kubernetes deployments behind it. I also work on the Electron desktop app. \textbf{Languages:} Portuguese (native) and English (fluent).
 
 %-----------SKILLS-----------
 \section{Skills}
   \resumeSubHeadingListStart
     \item\small{
-      \textbf{Languages:} TypeScript, JavaScript, Node.js, Swift, C++ \\
-      \textbf{Frameworks \& platforms:} React, Electron, Vite, Adobe UXP, Canva Apps SDK, Office.js, Atlassian Forge \\
-      \textbf{Infrastructure:} OAuth 2.0 / OIDC, Kubernetes, Azure, Cloudflare Workers, Redis, GitHub Actions \\
-      \textbf{AI:} MCP servers, agentic coding with Claude Code
+      \textbf{Front end:} TypeScript, React, Electron, Vite, Adobe UXP, Canva Apps SDK, Office.js, Atlassian Forge, Swift, C++ \\
+      \textbf{Back end:} Node.js, GraphQL, SQL Server, Redis, OAuth 2.0 / OIDC, Azure Functions \\
+      \textbf{Infrastructure:} Kubernetes, Azure, Cloudflare Workers, GitHub Actions
     }\vspace{-5pt}
   \resumeSubHeadingListEnd
 
@@ -121,14 +120,14 @@ I am a software engineer at \href{https://pageproof.com/}{PageProof}, a small re
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Software Engineer, Integrations platform}{Mar. 2023 -- Present}
+      {Full-stack Software Engineer, Integrations platform}{Mar. 2023 -- Present}
       {PageProof.com Limited}{Remote}
         \resumeItemListStart
-            \resumeItem{The integrations act on a user's PageProof account, so PageProof must issue their tokens. I designed one OAuth 2.0 (\href{https://www.rfc-editor.org/rfc/rfc6749.html}{RFC 6749}) server with OpenID Connect that nine of them sign in through, from the Adobe and Office plugins to Figma, Microsoft Teams and the MCP server Claude and ChatGPT use. It is moving to Kubernetes.}
+            \resumeItem{The integrations act on a user's PageProof account, so PageProof must issue their tokens. I designed one OAuth 2.0 (\href{https://www.rfc-editor.org/rfc/rfc6749.html}{RFC 6749}) server with OpenID Connect that ten of them sign in through, from the Adobe plugins to Microsoft Teams and the MCP server Claude, ChatGPT and Microsoft 365 Copilot use. I moved it to Kubernetes.}
+            \resumeItem{I built the Jira integration, which links a proof to its issue and keeps the two in step: status comments, remote links and the approved file sync automatically, on a Node.js service with Redis locks to keep events in order. I took the Atlassian Forge app through Atlassian's review, and it is live on the Atlassian Marketplace.}
             \resumeItem{I built the \href{https://pageproof.com/integrations}{integrations} that bring the review into the tools reviewers already use: the Canva, Microsoft Office, Final Cut Pro and QuarkXPress plugins and the Premiere Pro panel; I co-developed the Adobe UXP plugins and am rebuilding the Microsoft Teams app. The others now follow the setup I introduced: Bolt UXP for every Adobe plugin, React Query for data, and the CI I built for every repository.}
             \resumeItem{I am the main engineer on the Electron desktop app. Its comments panel was extracted into one package shared with the Adobe plugins, so a fix lands in every host at once.}
-            \resumeItem{I built the Jira integration, which links a proof to its issue and keeps the two in step: status comments, remote links and the approved file sync automatically, on a Node.js service with Redis locks to keep events in order. I took the Atlassian Forge app through Atlassian's review, and it is live on the Atlassian Marketplace.}
-            \resumeItem{I built the providers that deliver approved files to where each team keeps them: OneDrive, SharePoint, Canto and Bynder, with credentials encrypted per team. Dropbox and Google Drive are in progress.}
+            \resumeItem{I built the delivery of approved files to where each team keeps them: the OneDrive, SharePoint, Canto and Bynder providers in a Node.js service, with credentials encrypted per team.}
         \resumeItemListEnd
 
     \resumeSubheading
