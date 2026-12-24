@@ -103,7 +103,7 @@
 \section{Sobre mim}
     \justifying
 
-Sou engenheiro de software full-stack na \href{https://pageproof.com/}{PageProof}, uma pequena equipa remota que faz revisão e aprovação de conteúdos online para equipas de marketing e criativas. Trabalho na plataforma de integrações e construo as duas pontas de cada integração: a interface que corre dentro do Canva, Microsoft Office, Adobe Creative Cloud, Final Cut Pro ou Jira, e os serviços Node.js, o servidor OAuth 2.0 / OpenID Connect e os \emph{deployments} em Kubernetes por trás dela. \textbf{Idiomas:} português (nativo) e inglês (fluente).
+Sou engenheiro de software full-stack na \href{https://pageproof.com/}{PageProof}, uma pequena equipa remota que desenvolve uma ferramenta online de revisão e aprovação de conteúdos para equipas de marketing e criativas. Trabalho na plataforma de integrações e desenvolvo cada integração de ponta a ponta: a interface dentro do Canva, Microsoft Office, Adobe Creative Cloud, Final Cut Pro ou Jira, e os serviços Node.js, o servidor OAuth 2.0 / OpenID Connect e os \emph{deployments} em Kubernetes que a suportam. \textbf{Idiomas:} português (nativo) e inglês (fluente).
 
 %-----------SKILLS-----------
 \section{Competências}
@@ -123,26 +123,26 @@ Sou engenheiro de software full-stack na \href{https://pageproof.com/}{PageProof
       {Engenheiro de Software Full-stack, Plataforma de integrações}{mai. 2024 -- atual}
       {PageProof.com Limited}{Remoto}
         \resumeItemListStart
-            \resumeItem{As integrações usam a conta PageProof do utilizador, por isso é a PageProof que emite os \emph{tokens}. Concebi um só servidor OAuth 2.0 (\href{https://www.rfc-editor.org/rfc/rfc6749.html}{RFC 6749}) com OpenID Connect, pelo qual dez delas se autenticam, dos plugins Adobe ao Teams e ao servidor MCP que o Claude, o ChatGPT e o Microsoft 365 Copilot usam. Migrei-o para Kubernetes.}
-            \resumeItem{Construí a integração com o Jira, que liga uma prova à sua \emph{issue} e mantém as duas a par: comentários de estado, ligações remotas e o ficheiro aprovado sincronizam automaticamente, num serviço Node.js com \emph{locks} em Redis para manter os eventos em ordem. Levei a aplicação Forge pela revisão da Atlassian até ao Marketplace.}
-            \resumeItem{Construí as \href{https://pageproof.com/integrations}{integrações} que levam a revisão às ferramentas onde quem revê já trabalha: os plugins para Canva, Microsoft Office, Final Cut Pro e QuarkXPress e o painel do Premiere Pro; co-desenvolvi os plugins Adobe UXP e estou a reconstruir a aplicação do Microsoft Teams. Os outros seguem a base que introduzi: Bolt UXP em todos os plugins Adobe, React Query e a CI que construí para todos os repositórios.}
-            \resumeItem{Sou o principal engenheiro da aplicação Electron para computador. O seu painel de comentários foi extraído para um pacote partilhado com os plugins Adobe, para que uma correcção chegue a todas as aplicações de uma vez.}
-            \resumeItem{Construí a entrega dos ficheiros aprovados onde cada equipa os guarda: os fornecedores OneDrive, SharePoint, Canto e Bynder num serviço Node.js, com credenciais cifradas por equipa.}
+            \resumeItem{As integrações acedem à conta do utilizador, por isso é a PageProof que emite os \emph{tokens}. Concebi um servidor OAuth 2.0 (\href{https://www.rfc-editor.org/rfc/rfc6749.html}{RFC 6749}) com OpenID Connect que autentica dez integrações, dos plugins Adobe ao Microsoft Teams e ao servidor MCP usado pelo Claude, ChatGPT e Microsoft 365 Copilot. Migrei-o para Kubernetes.}
+            \resumeItem{Desenvolvi a integração com o Jira, que associa cada prova a uma \emph{issue} e mantém as duas sincronizadas: comentários de estado, ligações remotas e ficheiro aprovado, num serviço Node.js com \emph{locks} em Redis para garantir a ordem dos eventos. A aplicação Forge passou a revisão da Atlassian e está publicada no Marketplace.}
+            \resumeItem{Desenvolvi as \href{https://pageproof.com/integrations}{integrações} que levam a revisão às ferramentas do dia a dia: os plugins para Canva, Microsoft Office, Final Cut Pro e QuarkXPress e o painel para Premiere Pro. Desenvolvi em equipa os plugins Adobe UXP e estou a refazer a aplicação para Microsoft Teams. As restantes integrações seguem a base técnica que introduzi: Bolt UXP nos plugins Adobe, React Query e CI em todos os repositórios.}
+            \resumeItem{Sou o principal responsável pela aplicação desktop, em Electron. O painel de comentários foi extraído para um pacote partilhado com os plugins Adobe, pelo que uma correção chega a todas as aplicações ao mesmo tempo.}
+            \resumeItem{Desenvolvi a entrega dos ficheiros aprovados no armazenamento de cada equipa: integrações com OneDrive, SharePoint, Canto e Bynder num serviço Node.js, com credenciais cifradas por equipa.}
         \resumeItemListEnd
 
     \resumeSubheading
       {Engenheiro de Software Júnior}{mar. 2023 -- mai. 2024}
       {PageProof.com Limited}{Remoto}
         \resumeItemListStart
-            \resumeItem{Construí e mantive os plugins para Adobe Photoshop e InDesign e melhorei a versão móvel da aplicação web.}
+            \resumeItem{Desenvolvi e mantive os plugins para Adobe Photoshop e InDesign e melhorei a versão móvel da aplicação web.}
         \resumeItemListEnd
 
     \resumeSubheading
       {Analista de Investigação Operacional}{jan. 2022 -- set. 2022}
       {CTT – Correios de Portugal, S.A.}{Lisboa, Portugal}
         \resumeItemListStart
-            \resumeItem{Trabalhei na última etapa da distribuição do correio, em que o carteiro sai do centro de distribuição e visita cada código postal do seu giro. O objectivo era um modelo de rotas aplicável a qualquer centro do país.}
-            \resumeItem{Modelei-o como um problema de rotas de veículos com as restrições dos CTT e agrupei códigos postais em segmentos para as rotas se manterem estáveis de um dia para o outro, com \emph{dashboards} em Tableau para o planeamento. Este trabalho deu origem à minha tese de mestrado.}
+            \resumeItem{Trabalhei na última etapa da distribuição postal, em que o carteiro sai do centro de distribuição e percorre os códigos postais do seu giro.}
+            \resumeItem{Modelei a distribuição como um problema de rotas de veículos (VRP), com as restrições dos CTT, e agrupei códigos postais em segmentos para manter as rotas estáveis de dia para dia, com \emph{dashboards} em Tableau para apoio ao planeamento. Este trabalho deu origem à minha dissertação de mestrado.}
         \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -154,32 +154,32 @@ Sou engenheiro de software full-stack na \href{https://pageproof.com/}{PageProof
     \resumeProjectHeading
       {\textbf{\href{https://github.com/pprimor/igcp-aforro}{igcp-aforro}} $|$ \emph{biblioteca TypeScript \& CLI}}{}
       \resumeItemListStart
-        \resumeItem{Um simulador de Certificados de Aforro (Séries A a F), feito a partir das fórmulas da lei e publicado no \href{https://www.npmjs.com/package/igcp-aforro}{npm} com CLI, \href{https://igcp-aforro.primor.me/}{documentação}, API HTTP e servidor MCP, para que uma IA cite uma simulação em vez de a estimar.}
+        \resumeItem{Simulador de Certificados de Aforro (Séries A a F), baseado nas fórmulas da lei e publicado no \href{https://www.npmjs.com/package/igcp-aforro}{npm}, com CLI, \href{https://igcp-aforro.primor.me/}{documentação}, API HTTP e servidor MCP, para que uma IA cite uma simulação em vez de a estimar.}
       \resumeItemListEnd
 
     \resumeProjectHeading
       {\textbf{pnl} $|$ \emph{contabilidade pessoal em partidas dobradas, privada, TypeScript \& Electron}}{}
       \resumeItemListStart
-        \resumeItem{Um registo das minhas contas que lê extractos de mais de uma dúzia de bancos, corretoras e exchanges. Construí-o com agentes de programação, por isso nada do que escrevem é aceite sem verificação: cada importação é confrontada com o saldo do próprio banco, e mais de 3000 testes fixam cada relatório ao cêntimo.}
+        \resumeItem{Registo contabilístico das minhas contas, que importa extratos de mais de uma dúzia de bancos, corretoras e \emph{exchanges}. Foi desenvolvido com agentes de IA, pelo que nada é aceite sem verificação: cada importação é conferida com o saldo do próprio banco e mais de 3000 testes validam os relatórios ao cêntimo.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
 
 %-----------EDUCATION-----------
-\section{Educação}
+\section{Formação académica}
 \resumeSubHeadingListStart
 
   \resumeSubheading
     {Universidade NOVA de Lisboa}{set. 2020 -- dez. 2022}
-    {Mestrado em Ciência da Computação}{Lisboa, Portugal}
+    {Mestrado Integrado em Engenharia Informática}{Lisboa, Portugal}
 
   \resumeSubheading
     {Technische Universität Dresden}{abr. 2021 -- ago. 2021}
-    {Mobilidade Erasmus+ em Ciência da Computação}{Dresden, Alemanha}
+    {Mobilidade Erasmus+ em Engenharia Informática}{Dresden, Alemanha}
 
   \resumeSubheading
     {Universidade NOVA de Lisboa}{set. 2017 -- set. 2020}
-    {Licenciatura em Ciência da Computação}{Lisboa, Portugal}
+    {Licenciatura em Engenharia Informática}{Lisboa, Portugal}
 
 \resumeSubHeadingListEnd
 
